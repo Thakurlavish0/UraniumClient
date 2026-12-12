@@ -1,0 +1,16 @@
+format = 4
+id = "github.com/Thakurlavish0/UraniumClient"
+version = "3.3.4"
+
+[info]
+name = "Uranium Client"
+description = "69-module PvP, HUD, and Render native client for Minecraft Bedrock 1.26.70 on Android ARM64 (LeviLauncher)."
+tags = ["pvp", "hud", "render", "utility", "visual"]
+
+[[variants.""]]
+side = "client"
+platform = "android-arm64"
+
+[[variants."".assets]]
+type = "mcmod"
+urls = ["https://{{id}}/releases/download/v{{version}}/UraniumClient.mcmod"]
